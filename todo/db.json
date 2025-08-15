@@ -1,0 +1,232 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "bicky",
+      "password": "secret"
+    },
+    {
+      "id": "2",
+      "username": "student",
+      "password": "1234"
+    }
+  ],
+  "todos": [
+    {
+      "id": "1",
+      "title": "Learn JSON Server",
+      "completed": false,
+      "userId": 1
+    },
+    {
+      "id": "2",
+      "title": "Set up Axios instance",
+      "completed": true,
+      "userId": 1
+    },
+    {
+      "id": "3",
+      "title": "Render my user’s To-Dos",
+      "completed": false,
+      "userId": 2
+    },
+    {
+      "id": "b4f9",
+      "title": "abcs",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "4759",
+      "title": "hello world",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "85fa",
+      "title": "task 4",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "bd47",
+      "title": "task 5",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "71f9",
+      "title": "task 6",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "bd6c",
+      "title": "task 5",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "ba91",
+      "title": "task 5task 7task 8",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "8b64",
+      "title": "task 9",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "9db5",
+      "title": "h",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "f3bb",
+      "title": "task 1",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "436c",
+      "title": "ttask 4",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "e9e0",
+      "title": "ttask 5",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "4ba0",
+      "title": "ttask 7",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "265b",
+      "title": "ttask 8",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "2052",
+      "title": "ttask 9",
+      "completed": true,
+      "userId": "2"
+    },
+    {
+      "id": "d6c7",
+      "title": "ttask 00",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "e0d5",
+      "title": "ttas0001",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "6f48",
+      "title": "ttas0007",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "a59f",
+      "title": "0",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "d303",
+      "title": "00",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "ffc9",
+      "title": "000",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "6fb9",
+      "title": "0000",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "83a9",
+      "title": "00000",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "88ae",
+      "title": "000000",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "e1fa",
+      "title": "0000000",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "499a",
+      "title": "000000000",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "d441",
+      "title": "0000000000",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "9878",
+      "title": "000000000000",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "5306",
+      "title": "00000000000000",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "d10b",
+      "title": "000000000000000",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "4a36",
+      "title": "00000000000000000",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "e31e",
+      "title": "00000000000000000000000",
+      "completed": false,
+      "userId": "2"
+    },
+    {
+      "id": "dd5a",
+      "title": "000000000000000000000000",
+      "completed": false,
+      "userId": "2"
+    }
+  ]
+}
